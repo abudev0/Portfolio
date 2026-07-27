@@ -59,11 +59,19 @@ export type TranslationContent = {
       badge: string
       description: string
     }
-    turonDrain: {
+    sbmFood: {
       badge: string
       description: string
     }
-    sbmFood: {
+    ungOverseas: {
+      badge: string
+      description: string
+    }
+    ungAcademy: {
+      badge: string
+      description: string
+    }
+    gciLabs: {
       badge: string
       description: string
     }
@@ -118,9 +126,9 @@ export const translations: Record<LanguageCode, TranslationContent> = {
     hero: {
       titleStart: "Salom, men",
       highlightedName: "Abdulazizbek Abdusodiqov",
-      titleEnd: "— o'zbek fullstack dasturchiman",
-      subtitle: "Zamonaviy va chiroyli veb-saytlar va ilovalar yarataman.",
-      ctaGithub: "GitHub profilim",
+      titleEnd: "Fullstack Developer",
+      subtitle: "G‘oyalarni kodga aylantiraman va real foyda keltiruvchi veb-ilovalar yarataman. Toza kod, yaxshi arxitektura, ishonchli natija.",
+      ctaGithub: "Loyihalarim",
       ctaTelegram: "Telegram",
       ctaResume: "Resume yuklash",
     },
@@ -150,7 +158,7 @@ export const translations: Record<LanguageCode, TranslationContent> = {
     },
     projects: {
       badge: "Loyihalar",
-      heading: "Mening ishlarim",
+      heading: "So‘nggi loyihalar",
       subtitle: "Men yaratgan loyihalar va veb-saytlar",
       viewSite: "Saytni ko'rish",
       viewGithub: "GitHub'da ko'rish",
@@ -165,15 +173,25 @@ export const translations: Record<LanguageCode, TranslationContent> = {
         description:
           "Yong'in xavfsizligi uskunalari uchun korporativ veb-sayt. Backend qismini ishlab chiqdim — mahsulotlar boshqaruvi, buyurtmalar tizimi, ko'p tillik va admin panel API'lari NestJS va MongoDB asosida.",
       },
-      turonDrain: {
-        badge: "Korporativ",
-        description:
-          "TuronDrain uchun korporativ veb-sayt. Frontend Next.js va Tailwind CSS bilan, backend esa NestJS, MongoDB va Mongoose asosida qurilgan.",
-      },
       sbmFood: {
         badge: "E-commerce",
         description:
           "SBM Food uchun oziq-ovqat e-commerce platformasi. Frontend Next.js bilan, backend MongoDB, Mongoose va JWT autentifikatsiyasi bilan. To'lovlar Payme va Click orqali.",
+      },
+      ungOverseas: {
+        badge: "Korporativ",
+        description:
+          "Uzbekneftegazning xalqaro energetika savdosi, moliyalashtirish va investitsiya yo‘nalishlarini taqdim etuvchi zamonaviy ko‘p tilli korporativ platforma.",
+      },
+      ungAcademy: {
+        badge: "Ta’lim",
+        description:
+          "Energetika sohasi mutaxassislari uchun o‘quv dasturlari, hamkorlik imkoniyatlari va arizalarni birlashtirgan ko‘p tilli ta’lim platformasi.",
+      },
+      gciLabs: {
+        badge: "Laboratoriya",
+        description:
+          "Qimmatbaho toshlar va zargarlik buyumlarini sertifikatlash xizmatlari hamda sertifikatlarni onlayn tekshirish tizimiga ega korporativ platforma.",
       },
       upcoming: {
         title: "Keyingi loyiha",
@@ -224,9 +242,9 @@ export const translations: Record<LanguageCode, TranslationContent> = {
     hero: {
       titleStart: "Hi, I'm",
       highlightedName: "Abdulazizbek Abdusodiqov",
-      titleEnd: "— a fullstack developer from Uzbekistan",
-      subtitle: "I build modern, polished web applications and digital experiences.",
-      ctaGithub: "My GitHub Profile",
+      titleEnd: "Fullstack Developer",
+      subtitle: "I turn ideas into code and build useful web applications with clean architecture, careful execution, and dependable results.",
+      ctaGithub: "My projects",
       ctaTelegram: "Telegram",
       ctaResume: "Download Resume",
     },
@@ -256,7 +274,7 @@ export const translations: Record<LanguageCode, TranslationContent> = {
     },
     projects: {
       badge: "Projects",
-      heading: "My work",
+      heading: "Recent projects",
       subtitle: "Web projects and products I've built",
       viewSite: "View site",
       viewGithub: "View on GitHub",
@@ -271,15 +289,25 @@ export const translations: Record<LanguageCode, TranslationContent> = {
         description:
           "A corporate website for fire safety equipment. I delivered the backend: product management, ordering system, multilingual support, and admin panel APIs powered by NestJS and MongoDB.",
       },
-      turonDrain: {
-        badge: "Corporate",
-        description:
-          "Corporate website for TuronDrain. Built with a Next.js + Tailwind CSS frontend and a NestJS backend backed by MongoDB and Mongoose.",
-      },
       sbmFood: {
         badge: "E-commerce",
         description:
           "SBM Food e-commerce platform. Next.js frontend with MongoDB, Mongoose, and JWT authentication, plus Payme and Click payment integrations.",
+      },
+      ungOverseas: {
+        badge: "Corporate",
+        description:
+          "A modern multilingual corporate platform presenting Uzbekneftegaz’s international energy trading, structured finance, and investment activities.",
+      },
+      ungAcademy: {
+        badge: "Education",
+        description:
+          "A multilingual education platform bringing together energy-sector training programmes, partnership opportunities, and applications.",
+      },
+      gciLabs: {
+        badge: "Laboratory",
+        description:
+          "A corporate platform for gemstone and jewellery certification services with an integrated online certificate verification system.",
       },
       upcoming: {
         title: "Next project",
@@ -330,9 +358,9 @@ export const translations: Record<LanguageCode, TranslationContent> = {
     hero: {
       titleStart: "Привет, я",
       highlightedName: "Абдулазизбек Абдусодиков",
-      titleEnd: "— fullstack-разработчик из Узбекистана",
-      subtitle: "Создаю современные и продуманные веб-сайты и приложения.",
-      ctaGithub: "Мой профиль на GitHub",
+      titleEnd: "Fullstack Developer",
+      subtitle: "Превращаю идеи в код и создаю полезные веб-приложения с чистой архитектурой, вниманием к деталям и надёжным результатом.",
+      ctaGithub: "Мои проекты",
       ctaTelegram: "Telegram",
       ctaResume: "Скачать резюме",
     },
@@ -362,7 +390,7 @@ export const translations: Record<LanguageCode, TranslationContent> = {
     },
     projects: {
       badge: "Проекты",
-      heading: "Мои работы",
+      heading: "Последние проекты",
       subtitle: "Веб-проекты и продукты, которые я создал",
       viewSite: "Посмотреть сайт",
       viewGithub: "Посмотреть на GitHub",
@@ -377,15 +405,25 @@ export const translations: Record<LanguageCode, TranslationContent> = {
         description:
           "Корпоративный сайт для оборудования по пожарной безопасности. Я разработал только бэкенд: управление товарами, система заказов, мультиязычность и API админ-панели на NestJS и MongoDB.",
       },
-      turonDrain: {
-        badge: "Корпоративный",
-        description:
-          "Корпоративный сайт для TuronDrain. Фронтенд на Next.js и Tailwind CSS, бэкенд на NestJS с базой MongoDB и Mongoose.",
-      },
       sbmFood: {
         badge: "E-commerce",
         description:
           "E-commerce платформа SBM Food. Фронтенд на Next.js, база MongoDB с Mongoose и JWT авторизацией, платежи через Payme и Click.",
+      },
+      ungOverseas: {
+        badge: "Корпоративный",
+        description:
+          "Современная многоязычная корпоративная платформа о международной торговле энергоресурсами, финансировании и инвестиционных направлениях Uzbekneftegaz.",
+      },
+      ungAcademy: {
+        badge: "Образование",
+        description:
+          "Многоязычная образовательная платформа, объединяющая учебные программы для энергетической отрасли, партнёрские возможности и подачу заявок.",
+      },
+      gciLabs: {
+        badge: "Лаборатория",
+        description:
+          "Корпоративная платформа услуг по сертификации драгоценных камней и ювелирных изделий со встроенной онлайн-проверкой сертификатов.",
       },
       upcoming: {
         title: "Следующий проект",

@@ -5,13 +5,14 @@ import Link from "next/link"
 import { Menu } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
+import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet"
 import { useLanguage } from "@/components/language-provider"
 import { LanguageDropdown } from "@/components/language-dropdown"
 
 export function MobileMenu() {
   const [open, setOpen] = useState(false)
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
+  const homeLabel = language === "uz" ? "Bosh sahifa" : language === "ru" ? "Главная" : "Home"
 
   const handleLinkClick = () => {
     setOpen(false)
@@ -20,48 +21,58 @@ export function MobileMenu() {
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger asChild>
-        <Button variant="ghost" size="icon" className="md:hidden">
+        <Button variant="ghost" size="icon" className="mobile-menu-trigger md:hidden">
           <Menu className="h-6 w-6" />
           <span className="sr-only">{t.mobileMenu.openMenu}</span>
         </Button>
       </SheetTrigger>
-      <SheetContent side="right" className="w-[300px] sm:w-[400px]">
-        <div className="flex flex-col gap-6 mt-10">
+      <SheetContent side="right" className="mobile-menu-sheet w-[86vw] max-w-[340px]">
+        <SheetTitle className="mobile-menu-title">
+          abudev<span>.uz</span>
+        </SheetTitle>
+        <div className="mobile-menu-nav">
           <Link
-            href="#about"
-            className="text-lg font-medium hover:text-primary transition-colors"
+            href="#home"
+            className="mobile-menu-link"
             onClick={handleLinkClick}
           >
-            {t.nav.about}
+            <span>01</span>{homeLabel}
           </Link>
           <Link
-            href="#skills"
-            className="text-lg font-medium hover:text-primary transition-colors"
+            href="#about"
+            className="mobile-menu-link"
             onClick={handleLinkClick}
           >
-            {t.nav.skills}
+            <span>02</span>{t.nav.about}
           </Link>
           <Link
             href="#projects"
-            className="text-lg font-medium hover:text-primary transition-colors"
+            className="mobile-menu-link"
             onClick={handleLinkClick}
           >
-            {t.nav.projects}
+            <span>03</span>{t.nav.projects}
+          </Link>
+          <Link
+            href="#skills"
+            className="mobile-menu-link"
+            onClick={handleLinkClick}
+          >
+            <span>04</span>{t.nav.skills}
           </Link>
           <Link
             href="#contact"
-            className="text-lg font-medium hover:text-primary transition-colors"
+            className="mobile-menu-link"
             onClick={handleLinkClick}
           >
-            {t.nav.contact}
+            <span>05</span>{t.nav.contact}
           </Link>
-          <Button asChild className="mt-4">
+          <Button asChild className="mobile-menu-cta">
             <Link href="#contact" onClick={handleLinkClick}>
               {t.nav.contactCta}
             </Link>
           </Button>
-          <div className="pt-2 border-t">
-            <p className="text-sm text-muted-foreground mb-2">{t.header.languageLabel}</p>
+          <div className="mobile-menu-language">
+            <p>{t.header.languageLabel}</p>
             <LanguageDropdown triggerClassName="w-full" align="start" />
           </div>
         </div>
