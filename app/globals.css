@@ -749,6 +749,16 @@ a {
   height: 16px;
 }
 
+@media (min-width: 1600px) {
+  .hero-image {
+    inset: 0 max(0px, calc((100vw - 1600px) / 2)) 0 auto;
+    width: 1200px;
+    object-position: center 45%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 94%, transparent 100%);
+    mask-image: linear-gradient(90deg, transparent 0%, #000 7%, #000 94%, transparent 100%);
+  }
+}
+
 @media (max-width: 1000px) {
   .desktop-nav {
     gap: 18px;
