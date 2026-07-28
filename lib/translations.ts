@@ -1,5 +1,5 @@
 export const supportedLanguages = [
-  { code: "uz", label: "O'zbekcha" },
+  { code: "uz", label: "O‘zbekcha" },
   { code: "en", label: "English" },
   { code: "ru", label: "Русский" }
 ] as const
@@ -112,42 +112,42 @@ export type TranslationContent = {
 
 export const translations: Record<LanguageCode, TranslationContent> = {
   uz: {
-    languageName: "O'zbekcha",
+    languageName: "O‘zbekcha",
     header: {
       languageLabel: "Til",
     },
     nav: {
       about: "Haqimda",
-      skills: "Ko'nikmalar",
+      skills: "Ko‘nikmalar",
       projects: "Loyihalar",
       contact: "Aloqa",
-      contactCta: "Bog'lanish",
+      contactCta: "Bog‘lanish",
     },
     hero: {
       titleStart: "Salom, men",
       highlightedName: "Abdulazizbek Abdusodiqov",
-      titleEnd: "Fullstack Developer",
+      titleEnd: "Full-stack dasturchi",
       subtitle: "G‘oyalarni kodga aylantiraman va real foyda keltiruvchi veb-ilovalar yarataman. Toza kod, yaxshi arxitektura, ishonchli natija.",
       ctaGithub: "Loyihalarim",
       ctaTelegram: "Telegram",
-      ctaResume: "Resume yuklash",
+      ctaResume: "Rezyumeni yuklab olish",
     },
     about: {
       badge: "Haqimda",
       paragraphs: [
-        "Men Abdulazizbek Abdusodiqov (Abdulaziz-dev), 19 yoshli FullStack Developer man. 2006-yil may oyida tug'ilganman. O'rta maxsus ma'lumotga egaman.",
-        "Men zamonaviy veb-texnologiyalar bilan ishlashni yaxshi ko'raman va har doim yangi bilimlarni o'rganishga intilaman. Frontend va backend texnologiyalarini uyg'unlashtirib, to'liq funksional veb-ilovalarni ishlab chiqaman.",
+        "Men Abdulazizbek Abdusodiqov — 20 yoshli full-stack dasturchiman. 2006-yil may oyida tug‘ilganman va o‘rta maxsus ma’lumotga egaman.",
+        "Zamonaviy veb-texnologiyalar bilan ishlashni yaxshi ko‘raman va doimo yangi bilimlarni o‘rganishga intilaman. Frontend hamda backend texnologiyalarini uyg‘unlashtirib, to‘liq funksional veb-ilovalar yarataman.",
       ],
-      languagesTitle: "Til ko'nikmalari:",
+      languagesTitle: "Til ko‘nikmalari:",
       languageSkills: [
-        "O'zbek tili: Mahalliy",
-        "Rus tili: A2 (boshlang'ich)",
-        "Ingliz tili: A2 (boshlang'ich)",
+        "O‘zbek tili: ona tili",
+        "Rus tili: A2 (boshlang‘ich)",
+        "Ingliz tili: A2 (boshlang‘ich)",
       ],
     },
     skills: {
-      badge: "Ko'nikmalar",
-      heading: "Mening texnik ko'nikmalarim",
+      badge: "Ko‘nikmalar",
+      heading: "Mening texnik ko‘nikmalarim",
       subtitle: "Men quyidagi texnologiyalar bilan ishlashda tajribaga egaman:",
       frontendTitle: "Frontend",
       frontendDescription: "HTML, CSS, SCSS, JavaScript, React, Next.js, Tailwind CSS",
@@ -160,23 +160,23 @@ export const translations: Record<LanguageCode, TranslationContent> = {
       badge: "Loyihalar",
       heading: "So‘nggi loyihalar",
       subtitle: "Men yaratgan loyihalar va veb-saytlar",
-      viewSite: "Saytni ko'rish",
-      viewGithub: "GitHub'da ko'rish",
-      viewAll: "Barcha loyihalarni GitHub'da ko'rish",
+      viewSite: "Saytni ko‘rish",
+      viewGithub: "GitHub’da ko‘rish",
+      viewAll: "Barcha loyihalarni GitHub’da ko‘rish",
       phoneTech: {
         badge: "E-commerce",
         description:
-          "Telefon va texnika e'lonlari uchun zamonaviy marketplace platformasi. React va Next.js frontend, NestJS va PostgreSQL backend bilan yaratilgan. Foydalanuvchilar mahsulotlarini sotish va xarid qilish imkoniyatiga ega.",
+          "Telefon va texnika e’lonlari uchun zamonaviy marketpleys. Frontend qismi React va Next.js, backend qismi esa NestJS va PostgreSQL asosida yaratilgan. Platforma foydalanuvchilarga qurilmalarni sotish va xarid qilish imkonini beradi.",
       },
       firewise: {
         badge: "Backend API",
         description:
-          "Yong'in xavfsizligi uskunalari uchun korporativ veb-sayt. Backend qismini ishlab chiqdim — mahsulotlar boshqaruvi, buyurtmalar tizimi, ko'p tillik va admin panel API'lari NestJS va MongoDB asosida.",
+          "Yong‘in xavfsizligi uskunalari uchun korporativ veb-sayt. NestJS va MongoDB asosida mahsulotlarni boshqarish, buyurtmalar, ko‘p tillilik hamda boshqaruv paneli uchun API ishlab chiqdim.",
       },
       sbmFood: {
         badge: "E-commerce",
         description:
-          "SBM Food uchun oziq-ovqat e-commerce platformasi. Frontend Next.js bilan, backend MongoDB, Mongoose va JWT autentifikatsiyasi bilan. To'lovlar Payme va Click orqali.",
+          "SBM Food uchun elektron savdo platformasi. Frontend Next.js, backend esa MongoDB, Mongoose va JWT autentifikatsiyasi asosida yaratilgan. Payme hamda Click to‘lov tizimlari integratsiya qilingan.",
       },
       ungOverseas: {
         badge: "Korporativ",
@@ -195,21 +195,21 @@ export const translations: Record<LanguageCode, TranslationContent> = {
       },
       upcoming: {
         title: "Keyingi loyiha",
-        description: "Tez orada yangi loyihalar qo'shiladi",
+        description: "Tez orada yangi loyihalar qo‘shiladi",
       },
     },
     contact: {
       badge: "Aloqa",
-      heading: "Men bilan bog'laning",
+      heading: "Men bilan bog‘laning",
       subtitle: "Loyihangiz haqida gaplashmoqchimisiz? Menga xabar yuboring.",
       emailCardTitle: "Email",
       emailButton: "Email yuborish",
       telegramCardTitle: "Telegram",
-      telegramHandle: "@dev_abu",
-      telegramButton: "Telegramda bog'lanish",
+      telegramHandle: "@dev_abu0",
+      telegramButton: "Telegram orqali bog‘lanish",
       instagramCardTitle: "Instagram",
       instagramHandle: "@abu_dev0",
-      instagramButton: "Instagramga o'tish",
+      instagramButton: "Instagram profilini ochish",
     },
     footer: {
       rights: "Abdulaziz-dev (Abdulazizbek Abdusodiqov). Barcha huquqlar himoyalangan.",
@@ -221,9 +221,9 @@ export const translations: Record<LanguageCode, TranslationContent> = {
       openMenu: "Menyuni ochish",
     },
     themeToggle: {
-      ariaLabel: "Mavzuni o'zgartirish",
-      light: "Yorug'",
-      dark: "Qorong'i",
+      ariaLabel: "Mavzuni o‘zgartirish",
+      light: "Yorug‘",
+      dark: "Qorong‘i",
       system: "Tizim",
     },
   },
@@ -242,7 +242,7 @@ export const translations: Record<LanguageCode, TranslationContent> = {
     hero: {
       titleStart: "Hi, I'm",
       highlightedName: "Abdulazizbek Abdusodiqov",
-      titleEnd: "Fullstack Developer",
+      titleEnd: "Full-stack developer",
       subtitle: "I turn ideas into code and build useful web applications with clean architecture, careful execution, and dependable results.",
       ctaGithub: "My projects",
       ctaTelegram: "Telegram",
@@ -251,7 +251,7 @@ export const translations: Record<LanguageCode, TranslationContent> = {
     about: {
       badge: "About",
       paragraphs: [
-        "I'm Abdulazizbek Abdusodiqov (Abdulaziz-dev), a 19-year-old fullstack developer. I was born in May 2006 and hold a specialized secondary education.",
+        "I’m Abdulazizbek Abdusodiqov, a 20-year-old full-stack developer. I was born in May 2006 and hold a specialized secondary education qualification.",
         "I enjoy working with modern web technologies and constantly seek new knowledge. I combine frontend and backend tools to deliver complete, production-ready web applications.",
       ],
       languagesTitle: "Language skills:",
@@ -321,7 +321,7 @@ export const translations: Record<LanguageCode, TranslationContent> = {
       emailCardTitle: "Email",
       emailButton: "Send email",
       telegramCardTitle: "Telegram",
-      telegramHandle: "@dev_abu",
+      telegramHandle: "@dev_abu0",
       telegramButton: "Message on Telegram",
       instagramCardTitle: "Instagram",
       instagramHandle: "@abu_dev0",
@@ -358,7 +358,7 @@ export const translations: Record<LanguageCode, TranslationContent> = {
     hero: {
       titleStart: "Привет, я",
       highlightedName: "Абдулазизбек Абдусодиков",
-      titleEnd: "Fullstack Developer",
+      titleEnd: "Full-stack разработчик",
       subtitle: "Превращаю идеи в код и создаю полезные веб-приложения с чистой архитектурой, вниманием к деталям и надёжным результатом.",
       ctaGithub: "Мои проекты",
       ctaTelegram: "Telegram",
@@ -437,7 +437,7 @@ export const translations: Record<LanguageCode, TranslationContent> = {
       emailCardTitle: "Email",
       emailButton: "Отправить email",
       telegramCardTitle: "Telegram",
-      telegramHandle: "@dev_abu",
+      telegramHandle: "@dev_abu0",
       telegramButton: "Связаться в Telegram",
       instagramCardTitle: "Instagram",
       instagramHandle: "@abu_dev0",

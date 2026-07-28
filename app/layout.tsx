@@ -1,66 +1,78 @@
+import type { Metadata, Viewport } from "next"
 import type React from "react"
+
 import "@/app/globals.css"
-
-import { ThemeProvider } from "@/components/theme-provider"
 import { LanguageProvider } from "@/components/language-provider"
+import { ThemeProvider } from "@/components/theme-provider"
 
-export const metadata = {
-  title: "O'zbek, Ozbek, Uzbek FullStack Developer | Abdulazizbek Abdusodiqov (abu-dev, abudev, abu dev)",
-  description:
-    "O'zbek, Ozbek, Uzbek fullstack (full stack, full-stack) dasturchi. Abdulazizbek Abdusodiqov (abu-dev, abudev, abu dev) — zamonaviy veb va backend dasturchi. Next.js, React, Node.js, NestJS va boshqa texnologiyalar.",
-  keywords: [
-    "O'zbek",
-    "Ozbek",
-    "Uzbek",
-    "FullStack Developer",
-    "Full Stack Developer",
-    "Full-Stack Developer",
-    "fullstack",
-    "full stack",
-    "full-stack",
-    "Abdulazizbek Abdusodiqov",
-    "Abdusodiqov",
-    "Abdulaziz-dev",
-    "abu-dev",
-    "abu dev",
-    "abudev",
-    "abdulazizdev",
-    "abdulaziz dev",
-    "abdulaziz",
-    "dev",
-    "JavaScript Developer",
-    "React Developer",
-    "Next.js Developer",
-    "Node.js Developer",
-  ],
-  authors: [{ name: "Abdulazizbek Abdusodiqov", url: "https://github.com/abudev0" }],
+const siteUrl = "https://abdulazizdev.uz"
+const title = "Abdulazizbek Abdusodiqov — Full-stack dasturchi"
+const description =
+  "Abdulazizbek Abdusodiqovning portfolio sayti. Next.js, React, Node.js va NestJS yordamida yaratilgan veb-ilovalar, amaliy loyihalar va dasturlash ko‘nikmalari."
+
+export const metadata: Metadata = {
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  applicationName: "Abdulazizbek Abdusodiqov Portfolio",
+  authors: [{ name: "Abdulazizbek Abdusodiqov", url: siteUrl }],
   creator: "Abdulazizbek Abdusodiqov",
+  publisher: "Abdulazizbek Abdusodiqov",
+  category: "technology",
+  keywords: [
+    "Abdulazizbek Abdusodiqov",
+    "Abdulaziz-dev",
+    "abudev",
+    "O‘zbekiston full-stack dasturchi",
+    "Uzbek full-stack developer",
+    "Next.js dasturchi",
+    "React dasturchi",
+    "Node.js dasturchi",
+    "NestJS dasturchi",
+    "veb dasturchi portfolio",
+  ],
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
-    type: "website",
+    type: "profile",
     locale: "uz_UZ",
-    url: "https://abdulazizdev.uz",
-    title: "O'zbek, Ozbek, Uzbek FullStack Developer | Abdulazizbek Abdusodiqov (abu-dev, abudev, abu dev)",
-    description:
-      "O'zbek, Ozbek, Uzbek fullstack (full stack, full-stack) dasturchi. Abdulazizbek Abdusodiqov (abu-dev, abudev, abu dev) — zamonaviy veb va backend dasturchi. Next.js, React, Node.js, NestJS va boshqa texnologiyalar.",
-    siteName: "Abdulaziz-dev Portfolio",
+    url: "/",
+    title,
+    description,
+    siteName: "Abdulazizbek Abdusodiqov Portfolio",
+    firstName: "Abdulazizbek",
+    lastName: "Abdusodiqov",
   },
   twitter: {
     card: "summary_large_image",
-    title: "O'zbek, Ozbek, Uzbek FullStack Developer | Abdulazizbek Abdusodiqov (abu-dev, abudev, abu dev)",
-    description:
-      "O'zbek, Ozbek, Uzbek fullstack (full stack, full-stack) dasturchi. Abdulazizbek Abdusodiqov (abu-dev, abudev, abu dev) — zamonaviy veb va backend dasturchi. Next.js, React, Node.js, NestJS va boshqa texnologiyalar.",
-    creator: "@dev_abu",
+    title,
+    description,
   },
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
   icons: {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico",
     apple: "/favicon.ico",
   },
-    generator: 'v0.dev'
+  manifest: "/manifest.webmanifest",
+}
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#07090d",
+  colorScheme: "dark",
 }
 
 export default function RootLayout({
@@ -70,10 +82,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="uz" suppressHydrationWarning>
-      <head>
-        <link rel="canonical" href="https://abdulazizdev.uz" />
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-      </head>
       <body>
         <ThemeProvider attribute="class" defaultTheme="dark" forcedTheme="dark" enableSystem={false} disableTransitionOnChange>
           <LanguageProvider>{children}</LanguageProvider>

@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import Image from "next/image"
 import {
   ArrowRight,
   Braces,
@@ -58,7 +59,7 @@ const localContent: Record<
     fullCycle: "Frontenddan backendgacha",
     database: "Ma’lumotlar bazasi",
     databaseDescription: "Ma’lumotlarni loyihalash, saqlash va optimallashtirish.",
-    devopsDescription: "Ilovalarni production muhitiga tayyorlash va joylash.",
+    devopsDescription: "Ilovalarni ishga tushirishga tayyorlash va serverga joylashtirish.",
     aboutCta: "Batafsil ma’lumot",
     principles: ["Toza kod", "Foydalanuvchi tajribasi", "Barqaror arxitektura"],
     principleDescriptions: [
@@ -100,11 +101,11 @@ const localContent: Record<
     secondaryCta: "Мой путь",
     allProjects: "Смотреть все",
     projectHint: "Открыть сайт",
-    stats: ["Года опыта", "Проекты", "Технологии", "Полный цикл"],
+    stats: ["Опыт работы", "Проекты", "Технологии", "Полный цикл"],
     fullCycle: "От фронтенда до бэкенда",
     database: "Базы данных",
     databaseDescription: "Проектирование, хранение и оптимизация данных.",
-    devopsDescription: "Подготовка и развёртывание приложений в production.",
+    devopsDescription: "Подготовка и развёртывание приложений в рабочей среде.",
     aboutCta: "Подробнее",
     principles: ["Чистый код", "Пользовательский опыт", "Надёжная архитектура"],
     principleDescriptions: [
@@ -151,7 +152,7 @@ const projects = [
   {
     key: "sbmFood" as const,
     title: "SBMFood.uz",
-    image: "/sbmfood-cover.webp",
+    image: "/sbmfood-cover.png",
     href: "https://sbmfood.uz",
     tags: ["Next.js", "MongoDB", "Payme / Click"],
   },
@@ -161,6 +162,15 @@ export default function Home() {
   const { t, language } = useLanguage()
   const copy = localContent[language]
   const currentYear = new Date().getFullYear()
+  const accessibilityCopy = {
+    home: language === "uz" ? "Bosh sahifa" : language === "ru" ? "Главная" : "Home",
+    mainNavigation:
+      language === "uz" ? "Asosiy navigatsiya" : language === "ru" ? "Основная навигация" : "Main navigation",
+    experience:
+      language === "uz" ? "Tajriba ko‘rsatkichlari" : language === "ru" ? "Показатели опыта" : "Experience highlights",
+    projectPreview:
+      language === "uz" ? "loyihasining ko‘rinishi" : language === "ru" ? "— изображение проекта" : "project preview",
+  }
 
   const skillGroups = [
     {
@@ -201,11 +211,11 @@ export default function Home() {
 
       <header className="site-header">
         <div className="site-container header-inner">
-          <Link href="#home" className="brand" aria-label="Abudev bosh sahifa">
+          <Link href="#home" className="brand" aria-label={`Abudev — ${accessibilityCopy.home}`}>
             abudev<span>.uz</span>
           </Link>
-          <nav className="desktop-nav" aria-label="Asosiy navigatsiya">
-            <Link href="#home">{language === "uz" ? "Bosh sahifa" : language === "ru" ? "Главная" : "Home"}</Link>
+          <nav className="desktop-nav" aria-label={accessibilityCopy.mainNavigation}>
+            <Link href="#home">{accessibilityCopy.home}</Link>
             <Link href="#about">{t.nav.about}</Link>
             <Link href="#projects">{t.nav.projects}</Link>
             <Link href="#skills">{t.nav.skills}</Link>
@@ -223,10 +233,14 @@ export default function Home() {
 
       <main>
         <section id="home" className="hero-section">
-          <img
+          <Image
             src="/hero-portrait-v2.png"
-            alt="Abdulazizbek Abdusodiqov — Fullstack Developer"
+            alt={`Abdulazizbek Abdusodiqov — ${t.hero.titleEnd}`}
             className="hero-image"
+            width={1672}
+            height={941}
+            priority
+            sizes="100vw"
           />
           <div className="hero-overlay" />
           <div className="site-container hero-inner">
@@ -246,7 +260,7 @@ export default function Home() {
         </section>
 
         <div className="site-container">
-          <section className="stats-panel" aria-label="Tajriba ko‘rsatkichlari">
+          <section className="stats-panel" aria-label={accessibilityCopy.experience}>
             <div className="stat-item">
               <CalendarDays />
               <div><strong>2+</strong><span>{copy.stats[0]}</span></div>
@@ -268,7 +282,7 @@ export default function Home() {
           <section id="projects" className="content-section">
             <div className="section-heading-row">
               <h2>{t.projects.heading}</h2>
-              <Link href="https://github.com/abudev0" target="_blank" rel="noreferrer" className="text-link">
+              <Link href="https://github.com/abudev0" target="_blank" rel="noopener noreferrer" className="text-link">
                 {copy.allProjects}<ArrowRight />
               </Link>
             </div>
@@ -277,8 +291,14 @@ export default function Home() {
                 const translation = t.projects[project.key]
                 return (
                   <article className="project-card" key={project.title}>
-                    <Link href={project.href} target="_blank" rel="noreferrer" className="project-image-link">
-                      <img src={project.image} alt={`${project.title} loyiha ko‘rinishi`} />
+                    <Link href={project.href} target="_blank" rel="noopener noreferrer" className="project-image-link">
+                      <Image
+                        src={project.image}
+                        alt={`${project.title} ${accessibilityCopy.projectPreview}`}
+                        width={1200}
+                        height={638}
+                        sizes="(max-width: 760px) 100vw, (max-width: 1100px) 50vw, 33vw"
+                      />
                       <span>{copy.projectHint}<ArrowRight /></span>
                     </Link>
                     <div className="project-body">
@@ -339,14 +359,14 @@ export default function Home() {
 
           <section id="contact" className="contact-card">
             <div className="contact-visual" aria-hidden="true">
-              <img src="/hero-portrait-v2.png" alt="" />
+              <Image src="/hero-portrait-v2.png" alt="" width={1672} height={941} sizes="(max-width: 760px) 100vw, 45vw" />
             </div>
             <div className="contact-copy">
               <p className="eyebrow">{t.contact.badge}</p>
               <h2>{copy.contactHeading}</h2>
               <p>{copy.contactText}</p>
               <div className="contact-actions">
-                <Link href="https://t.me/dev_abu0" target="_blank" rel="noreferrer" className="button button-primary">
+                <Link href="https://t.me/dev_abu0" target="_blank" rel="noopener noreferrer" className="button button-primary">
                   {copy.contactCta}<Send />
                 </Link>
                 <Link href="mailto:abdulazizbekabdusodiqov@gmail.com" className="icon-button" aria-label="Email">
@@ -362,9 +382,9 @@ export default function Home() {
         <div className="site-container footer-inner">
           <p>© {currentYear} abudev. {t.footer.rights.split(". ").slice(-1)}</p>
           <div className="footer-links">
-            <Link href="https://github.com/abudev0" target="_blank" rel="noreferrer"><Github />GitHub</Link>
-            <Link href="https://t.me/dev_abu0" target="_blank" rel="noreferrer"><Send />Telegram</Link>
-            <Link href="https://www.instagram.com/abu_dev0" target="_blank" rel="noreferrer"><Instagram />Instagram</Link>
+            <Link href="https://github.com/abudev0" target="_blank" rel="noopener noreferrer"><Github />GitHub</Link>
+            <Link href="https://t.me/dev_abu0" target="_blank" rel="noopener noreferrer"><Send />Telegram</Link>
+            <Link href="https://www.instagram.com/abu_dev0" target="_blank" rel="noopener noreferrer"><Instagram />Instagram</Link>
             <Link href="/resume/Abdulazizbek_Abdusodiqov_Resume.pdf" download><Download />{t.hero.ctaResume}</Link>
           </div>
         </div>
