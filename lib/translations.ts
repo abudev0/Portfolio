@@ -59,7 +59,15 @@ export type TranslationContent = {
       badge: string
       description: string
     }
-    sbmFood: {
+    milliyCola: {
+      badge: string
+      description: string
+    }
+    mebelGo: {
+      badge: string
+      description: string
+    }
+    beshMarket: {
       badge: string
       description: string
     }
@@ -173,10 +181,20 @@ export const translations: Record<LanguageCode, TranslationContent> = {
         description:
           "Yong‘in xavfsizligi uskunalari uchun korporativ veb-sayt. NestJS va MongoDB asosida mahsulotlarni boshqarish, buyurtmalar, ko‘p tillilik hamda boshqaruv paneli uchun API ishlab chiqdim.",
       },
-      sbmFood: {
-        badge: "E-commerce",
+      milliyCola: {
+        badge: "Korporativ",
         description:
-          "SBM Food uchun elektron savdo platformasi. Frontend Next.js, backend esa MongoDB, Mongoose va JWT autentifikatsiyasi asosida yaratilgan. Payme hamda Click to‘lov tizimlari integratsiya qilingan.",
+          "Milliy Cola (Sayhun Group Bottlers) uchun uz/ru/en tillaridagi korporativ sayt. Mahsulotlar, yangiliklar, diler arizalari va murojaatlar uchun alohida admin panel.",
+      },
+      mebelGo: {
+        badge: "Marketpleys",
+        description:
+          "Mebel do‘konlari, ustalar va b/u mebel e’lonlari bitta ilovada: xaritada yaqin ustalar, buyurtmalar, hamyon va Payme/Click to‘lovlari. Backend NestJS, admin panel Next.js.",
+      },
+      beshMarket: {
+        badge: "Yetkazib berish",
+        description:
+          "Ovqat va mahsulot yetkazib berish platformasining mijoz va kuryer ilovalari: Yandex xaritalari, Firebase push-bildirishnomalar, Socket.IO orqali real vaqt. Backend NestJS + MongoDB.",
       },
       ungOverseas: {
         badge: "Korporativ",
@@ -289,10 +307,20 @@ export const translations: Record<LanguageCode, TranslationContent> = {
         description:
           "A corporate website for fire safety equipment. I delivered the backend: product management, ordering system, multilingual support, and admin panel APIs powered by NestJS and MongoDB.",
       },
-      sbmFood: {
-        badge: "E-commerce",
+      milliyCola: {
+        badge: "Corporate",
         description:
-          "SBM Food e-commerce platform. Next.js frontend with MongoDB, Mongoose, and JWT authentication, plus Payme and Click payment integrations.",
+          "A uz/ru/en corporate website for Milliy Cola (Sayhun Group Bottlers) with its own admin panel for products, news, dealer applications and leads.",
+      },
+      mebelGo: {
+        badge: "Marketplace",
+        description:
+          "Furniture stores, craftsmen and second-hand listings in one app: nearby craftsmen on a map, orders, a wallet and Payme / Click payments. NestJS backend, Next.js admin.",
+      },
+      beshMarket: {
+        badge: "Delivery",
+        description:
+          "Customer and courier apps for a food and grocery delivery platform: Yandex Maps, Firebase push notifications and real-time updates via Socket.IO. NestJS + MongoDB backend.",
       },
       ungOverseas: {
         badge: "Corporate",
@@ -405,10 +433,20 @@ export const translations: Record<LanguageCode, TranslationContent> = {
         description:
           "Корпоративный сайт для оборудования по пожарной безопасности. Я разработал только бэкенд: управление товарами, система заказов, мультиязычность и API админ-панели на NestJS и MongoDB.",
       },
-      sbmFood: {
-        badge: "E-commerce",
+      milliyCola: {
+        badge: "Корпоративный",
         description:
-          "E-commerce платформа SBM Food. Фронтенд на Next.js, база MongoDB с Mongoose и JWT авторизацией, платежи через Payme и Click.",
+          "Корпоративный сайт Milliy Cola (Sayhun Group Bottlers) на uz/ru/en с собственной админ-панелью для продукции, новостей, заявок дилеров и обращений.",
+      },
+      mebelGo: {
+        badge: "Маркетплейс",
+        description:
+          "Мебельные магазины, мастера и б/у мебель в одном приложении: мастера на карте, заказы, кошелёк и оплата Payme / Click. Бэкенд на NestJS, админка на Next.js.",
+      },
+      beshMarket: {
+        badge: "Доставка",
+        description:
+          "Приложения клиента и курьера для платформы доставки еды и товаров: Яндекс Карты, push-уведомления Firebase и real-time на Socket.IO. Бэкенд на NestJS + MongoDB.",
       },
       ungOverseas: {
         badge: "Корпоративный",

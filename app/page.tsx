@@ -47,6 +47,8 @@ const localContent: Record<
     contactText: string
     contactCta: string
     builtWith: string
+    mobileApp: string
+    courierApp: string
   }
 > = {
   uz: {
@@ -71,6 +73,8 @@ const localContent: Record<
     contactText: "Yangi loyiha g‘oyangiz bormi yoki mavjud mahsulotingizni yaxshilamoqchimisiz? Keling, birgalikda muhokama qilaylik.",
     contactCta: "Bog‘lanish",
     builtWith: "Next.js bilan yaratilgan",
+    mobileApp: "Mobil ilova",
+    courierApp: "Kuryer ilovasi",
   },
   en: {
     eyebrow: "HELLO, I’M",
@@ -94,6 +98,8 @@ const localContent: Record<
     contactText: "Have a new idea or want to improve an existing product? Let’s talk and turn it into a dependable digital experience.",
     contactCta: "Get in touch",
     builtWith: "Built with Next.js",
+    mobileApp: "Mobile app",
+    courierApp: "Courier app",
   },
   ru: {
     eyebrow: "ПРИВЕТ, Я",
@@ -117,44 +123,83 @@ const localContent: Record<
     contactText: "Есть идея нового проекта или хотите улучшить существующий продукт? Давайте обсудим и найдём сильное решение.",
     contactCta: "Связаться",
     builtWith: "Создано на Next.js",
+    mobileApp: "Мобильное приложение",
+    courierApp: "Приложение курьера",
   },
 }
 
-const projects = [
+type ProjectKey = "milliyCola" | "mebelGo" | "beshMarket" | "ungOverseas" | "ungAcademy" | "gciLabs" | "firewise"
+
+type Project = {
+  key: ProjectKey
+  title: string
+  image: string
+  href: string
+  tags: string[]
+  mobile?: boolean
+  stores?: { label: string; href: string; courier?: boolean }[]
+}
+
+const projects: Project[] = [
   {
-    key: "ungOverseas" as const,
+    key: "milliyCola",
+    title: "Milliy Cola",
+    image: "/milliy-cola-cover.webp",
+    href: "https://sayhungroupbottlers.uz",
+    tags: ["Next.js", "PostgreSQL", "Admin panel"],
+  },
+  {
+    key: "mebelGo",
+    title: "MebelGo",
+    image: "/mebelgo-cover.webp",
+    href: "https://play.google.com/store/apps/details?id=com.mebelgo",
+    tags: ["React Native", "NestJS", "MongoDB"],
+    mobile: true,
+    stores: [
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.mebelgo" },
+      { label: "App Store", href: "https://apps.apple.com/uz/app/mebelgo-mebel-va-ustalar/id6823038061" },
+    ],
+  },
+  {
+    key: "beshMarket",
+    title: "Besh Market",
+    image: "/beshmarket-cover.webp",
+    href: "https://play.google.com/store/apps/details?id=com.beshmarket",
+    tags: ["React Native", "TypeScript", "Socket.IO"],
+    mobile: true,
+    stores: [
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.beshmarket" },
+      { label: "App Store", href: "https://apps.apple.com/uz/app/besh-market/id6766221967" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/details?id=com.courier", courier: true },
+    ],
+  },
+  {
+    key: "ungOverseas",
     title: "UNG Overseas",
     image: "/ung-overseas-cover.webp",
     href: "https://ungoverseas.com",
     tags: ["Next.js", "Multilingual", "Corporate"],
   },
   {
-    key: "ungAcademy" as const,
+    key: "ungAcademy",
     title: "UNG Academy",
     image: "/ung-academy-cover.webp",
     href: "https://ung.academy",
     tags: ["Next.js", "Multilingual", "Education"],
   },
   {
-    key: "gciLabs" as const,
+    key: "gciLabs",
     title: "GCI Labs",
     image: "/gci-labs-cover.webp",
     href: "https://gci-labs.uz",
     tags: ["Next.js", "Certificate System", "Multilingual"],
   },
   {
-    key: "firewise" as const,
+    key: "firewise",
     title: "Firewise.uz",
     image: "/firewise.png",
     href: "https://firewise.uz",
     tags: ["NestJS", "MongoDB", "REST API"],
-  },
-  {
-    key: "sbmFood" as const,
-    title: "SBMFood.uz",
-    image: "/sbmfood-cover.png",
-    href: "https://sbmfood.uz",
-    tags: ["Next.js", "MongoDB", "Payme / Click"],
   },
 ]
 
@@ -308,8 +353,19 @@ export default function Home() {
                       </div>
                       <p>{translation.description}</p>
                       <div className="tag-list">
+                        {project.mobile && <span className="tag-highlight">{copy.mobileApp}</span>}
                         {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
                       </div>
+                      {project.stores && (
+                        <div className="store-links">
+                          {project.stores.map((store) => (
+                            <Link key={store.href} href={store.href} target="_blank" rel="noopener noreferrer">
+                              {store.courier ? `${copy.courierApp} · ${store.label}` : store.label}
+                              <ArrowRight aria-hidden="true" />
+                            </Link>
+                          ))}
+                        </div>
+                      )}
                     </div>
                   </article>
                 )

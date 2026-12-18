@@ -505,6 +505,37 @@ a {
   font-size: 0.62rem;
 }
 
+.tag-list .tag-highlight {
+  color: #0b0d0c;
+  background: #dcb979;
+  font-weight: 700;
+}
+
+.store-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin-top: 14px;
+}
+
+.store-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #dcb979;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.store-links a:hover {
+  color: #f1d9ad;
+}
+
+.store-links svg {
+  width: 13px;
+  height: 13px;
+}
+
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
