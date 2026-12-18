@@ -6,7 +6,7 @@ import { LanguageProvider } from "@/components/language-provider"
 import { Snowfall } from "@/components/snowfall"
 import { ThemeProvider } from "@/components/theme-provider"
 
-const siteUrl = "https://abdulazizdev.uz"
+const siteUrl = "https://www.abudev.uz"
 const title = "Abdulazizbek Abdusodiqov — Full-stack dasturchi"
 const description =
   "Abdulazizbek Abdusodiqovning portfolio sayti. Next.js, React, Node.js va NestJS yordamida yaratilgan veb-ilovalar, amaliy loyihalar va dasturlash ko‘nikmalari."

@@ -8,7 +8,7 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
       },
     ],
-    sitemap: "https://abdulazizdev.uz/sitemap.xml",
-    host: "https://abdulazizdev.uz",
+    sitemap: "https://www.abudev.uz/sitemap.xml",
+    host: "https://www.abudev.uz",
   }
 }
