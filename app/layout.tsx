@@ -3,6 +3,7 @@ import type React from "react"
 
 import "@/app/globals.css"
 import { LanguageProvider } from "@/components/language-provider"
+import { Snowfall } from "@/components/snowfall"
 import { ThemeProvider } from "@/components/theme-provider"
 
 const siteUrl = "https://abdulazizdev.uz"
@@ -86,6 +87,7 @@ export default function RootLayout({
         <ThemeProvider attribute="class" defaultTheme="dark" forcedTheme="dark" enableSystem={false} disableTransitionOnChange>
           <LanguageProvider>{children}</LanguageProvider>
         </ThemeProvider>
+        <Snowfall />
       </body>
     </html>
   )

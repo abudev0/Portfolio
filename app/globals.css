@@ -1186,6 +1186,16 @@ a {
   background: rgba(255, 255, 255, 0.02);
 }
 
+.snowfall-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  user-select: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
