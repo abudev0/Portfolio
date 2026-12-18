@@ -342,7 +342,7 @@ export default function Home() {
               <h2>{t.about.badge}</h2>
               <p>{t.about.paragraphs[0]}</p>
               <p>{t.about.paragraphs[1]}</p>
-              <Link href="mailto:abdulazizbekabdusodiqov@gmail.com" className="button button-secondary button-small">
+              <Link href="mailto:abdulazizbekabdusodiqov467@gmail.com" className="button button-secondary button-small">
                 {copy.aboutCta}<ArrowRight />
               </Link>
             </div>
@@ -366,10 +366,10 @@ export default function Home() {
               <h2>{copy.contactHeading}</h2>
               <p>{copy.contactText}</p>
               <div className="contact-actions">
-                <Link href="https://t.me/dev_abu0" target="_blank" rel="noopener noreferrer" className="button button-primary">
+                <Link href="https://t.me/dev_abu" target="_blank" rel="noopener noreferrer" className="button button-primary">
                   {copy.contactCta}<Send />
                 </Link>
-                <Link href="mailto:abdulazizbekabdusodiqov@gmail.com" className="icon-button" aria-label="Email">
+                <Link href="mailto:abdulazizbekabdusodiqov467@gmail.com" className="icon-button" aria-label="Email">
                   <Mail />
                 </Link>
               </div>
@@ -383,7 +383,7 @@ export default function Home() {
           <p>© {currentYear} abudev. {t.footer.rights.split(". ").slice(-1)}</p>
           <div className="footer-links">
             <Link href="https://github.com/abudev0" target="_blank" rel="noopener noreferrer"><Github />GitHub</Link>
-            <Link href="https://t.me/dev_abu0" target="_blank" rel="noopener noreferrer"><Send />Telegram</Link>
+            <Link href="https://t.me/dev_abu" target="_blank" rel="noopener noreferrer"><Send />Telegram</Link>
             <Link href="https://www.instagram.com/abu_dev0" target="_blank" rel="noopener noreferrer"><Instagram />Instagram</Link>
             <Link href="/resume/Abdulazizbek_Abdusodiqov_Resume.pdf" download><Download />{t.hero.ctaResume}</Link>
           </div>

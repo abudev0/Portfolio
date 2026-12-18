@@ -34,7 +34,7 @@ export function StructuredData() {
           "Next.js, React, Node.js va NestJS yordamida zamonaviy veb-ilovalar yaratadigan o‘zbekistonlik full-stack dasturchi.",
         sameAs: [
           "https://github.com/abudev0",
-          "https://t.me/dev_abu0",
+          "https://t.me/dev_abu",
           "https://www.instagram.com/abu_dev0",
         ],
         knowsAbout: [
