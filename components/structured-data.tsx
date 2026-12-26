@@ -1,4 +1,4 @@
-const siteUrl = "https://www.abudev.uz"
+const siteUrl = "https://abdulazizbek.uz"
 
 export function StructuredData() {
   const structuredData = {

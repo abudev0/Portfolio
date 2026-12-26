@@ -28,7 +28,7 @@ export function MobileMenu() {
       </SheetTrigger>
       <SheetContent side="right" className="mobile-menu-sheet w-[86vw] max-w-[340px]">
         <SheetTitle className="mobile-menu-title">
-          abudev<span>.uz</span>
+          abdulazizbek<span>.uz</span>
         </SheetTitle>
         <div className="mobile-menu-nav">
           <Link

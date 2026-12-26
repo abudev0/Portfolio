@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next"
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Abdulazizbek Abdusodiqov — Full-stack dasturchi",
-    short_name: "abudev.uz",
+    short_name: "abdulazizbek.uz",
     description:
       "Abdulazizbek Abdusodiqovning portfolio sayti, loyihalari va dasturlash ko‘nikmalari.",
     start_url: "/",

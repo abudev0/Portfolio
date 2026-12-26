@@ -36,7 +36,7 @@ export default function OpenGraphImage() {
         />
         <div style={{ display: "flex", flexDirection: "column", maxWidth: 940 }}>
           <div style={{ color: "#19c98b", display: "flex", fontSize: 30, fontWeight: 700, marginBottom: 28 }}>
-            ABUDEV.UZ
+            ABDULAZIZBEK.UZ
           </div>
           <div style={{ display: "flex", fontSize: 68, fontWeight: 800, letterSpacing: -2, lineHeight: 1.06 }}>
             Abdulazizbek Abdusodiqov

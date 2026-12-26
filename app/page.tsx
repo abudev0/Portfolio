@@ -256,8 +256,8 @@ export default function Home() {
 
       <header className="site-header">
         <div className="site-container header-inner">
-          <Link href="#home" className="brand" aria-label={`Abudev — ${accessibilityCopy.home}`}>
-            abudev<span>.uz</span>
+          <Link href="#home" className="brand" aria-label={`Abdulazizbek — ${accessibilityCopy.home}`}>
+            abdulazizbek<span>.uz</span>
           </Link>
           <nav className="desktop-nav" aria-label={accessibilityCopy.mainNavigation}>
             <Link href="#home">{accessibilityCopy.home}</Link>
@@ -436,7 +436,7 @@ export default function Home() {
 
       <footer className="site-footer">
         <div className="site-container footer-inner">
-          <p>© {currentYear} abudev. {t.footer.rights.split(". ").slice(-1)}</p>
+          <p>© {currentYear} abdulazizbek.uz. {t.footer.rights.split(". ").slice(-1)}</p>
           <div className="footer-links">
             <Link href="https://github.com/abudev0" target="_blank" rel="noopener noreferrer"><Github />GitHub</Link>
             <Link href="https://t.me/dev_abu" target="_blank" rel="noopener noreferrer"><Send />Telegram</Link>
